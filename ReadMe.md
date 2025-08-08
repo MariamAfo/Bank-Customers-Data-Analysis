@@ -2,7 +2,7 @@
 
 ## Problem Statement
 
-You have been provided with a dataset containing key demographic and financial details of bank customers. Your goal is to analyze the dataset to gain insights into customer behavior, financial standing, and engagement patterns.
+The bank wants to understand its customers better to improve retention and increase product usage. Using the dataset of customer demographics, finances, and engagement details, the goal is to find patterns and insights that explain customer behavior and help the bank make better decisions.
 
 ## Objectives
 
